@@ -3,17 +3,18 @@
 
 # Requirements
 - Google oauth2 credentials { CLIENT_ID + CLIENT_SECRET }
-- .env file
-- 
+- `.env` file
+- `valid-sigs.json` file
 
 ## Generating Google oauth2 credentials
-- 
+- https://developers.google.com/adwords/api/docs/guides/authentication
 
-# Environment Variables
-- Be sure to create a `.env` file in `src/front-end` (or wherever the Go code is placed)
+## Contents of `.env` file
 ```sh
+# To create .env file
 touch .env
 ```
+
 - `.env` must have the following `5` environment variables 
   - `GOOGLE_CLIENT_ID`
     - This is provided to the developer via Google.
@@ -30,16 +31,30 @@ touch .env
       - `"prod"` : tests on `sig-track.xyz/oauth2/callback` endpoint i.e. for production
     - Default is "test" functionality
 
+### Example of `.env file`
 
+
+## Contents of `valid-sigs.json` file
+- 
+
+### Example of `valid-sigs.json` file
 
 # TLDR
 ```sh
+# Change to src/front-end directory
 cd src/front-end
+
+# .env file
 cat <<EOF > .env
 GOOGLE_CLIENT_ID=""
 GOOGLE_CLIENT_SECRET=""
 SESSION_KEY=""
 BENDPOINT=""
 TYPE=""
+EOF
+
+# valid-sigs.json file
+cat <<EOF > valid-sigs.json
+[ "sig1", "sig2", "sig3", ... ] 
 EOF
 ```
