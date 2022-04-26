@@ -31,13 +31,23 @@ touch .env
       - `"prod"` : tests on `sig-track.xyz/oauth2/callback` endpoint i.e. for production
     - Default is "test" functionality
 
-### Example of `.env file`
-
+### Example of `.env` file
+- The following is an example. (I would be really surprised and impressed with myself if it somehow works in production using this)
+```.env
+GOOGLE_CLIENT_ID="984389xxx-2jn3nxxx.apps.googleusercontent.com"
+GOOGLE_CLIENT_SECRET="GOCSPX-nasdjfn4xxxxxxx"
+SESSION_KEY="nfknrkfnf5igi455tgkndg5id"
+BENDPOINT="ec2-yeehaw.aws.com"
+TYPE="prod"
+```
 
 ## Contents of `valid-sigs.json` file
-- 
+- File should be a valid json list.
 
 ### Example of `valid-sigs.json` file
+```json
+[ "ai", "minecraft", "swe", "sig•mal", "playas-but-better-faster-harder-stronger", "cloud" ] 
+```
 
 # TLDR
 ```sh
@@ -55,6 +65,6 @@ EOF
 
 # valid-sigs.json file
 cat <<EOF > valid-sigs.json
-[ "sig1", "sig2", "sig3", ... ] 
+[ "", ""] 
 EOF
 ```
