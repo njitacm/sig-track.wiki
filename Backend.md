@@ -1,3 +1,9 @@
-# Requirements
+# :hammer: How to Build
+```sh
+cd src/api
 
-# Environment Variables
+# To Compile Program
+make 
+# To Compile and Run Program
+make run
+```
