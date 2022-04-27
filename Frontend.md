@@ -24,6 +24,7 @@ touch .env
     - For the developer to choose. (At the time of writing this it is some random characters but there is definitely a better (and more secure) way of doing this and may be omitted in the future)
   - `BENDPOINT`
     - This should be the endpoint (server, area, etc.) where the `src/api` portion of the code is being run 
+    - Be sure to take special note of which protocol that the api server runs. i.e `http` vs `https`
   - `TYPE`
     - Helps maintainers / testers
     - Option between `"test"` or `"prod"`
